@@ -339,6 +339,8 @@ jobs:
       # a single process is what keeps the recording under the OOM killer.
       - name: Running impacted Pest tests
         if: steps.baseline.outputs.usable == 'true'
+        # A run that needs longer reaches most of the suite, which the matrix already covers.
+        timeout-minutes: 8
         env:
           GH_TOKEN: ${{ github.token }}
           PEST_MEMORY_LIMIT: '2G'
