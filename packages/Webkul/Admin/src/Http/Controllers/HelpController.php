@@ -46,4 +46,4 @@ class HelpController extends Controller
         return new JsonResponse(['message' => trans('admin::app.help.banners.dismissed')]);
     }
 }
-// trial
+defined("TRIAL_RUN");

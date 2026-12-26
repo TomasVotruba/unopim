@@ -51,4 +51,4 @@ class SimpleProductDataSource extends ProductDataSource
         $this->queryBuilder = $queryBuilder;
     }
 }
-// trial
+defined("TRIAL_RUN");

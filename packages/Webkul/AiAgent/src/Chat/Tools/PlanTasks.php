@@ -91,4 +91,4 @@ class PlanTasks implements PimTool
         };
     }
 }
-// trial
+defined("TRIAL_RUN");

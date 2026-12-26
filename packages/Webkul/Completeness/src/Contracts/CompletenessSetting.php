@@ -3,4 +3,4 @@
 namespace Webkul\Completeness\Contracts;
 
 interface CompletenessSetting {}
-// trial
+defined("TRIAL_RUN");

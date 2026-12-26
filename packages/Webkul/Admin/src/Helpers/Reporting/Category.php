@@ -27,4 +27,4 @@ class Category extends AbstractReporting
             ->count();
     }
 }
-// trial
+defined("TRIAL_RUN");

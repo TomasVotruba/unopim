@@ -132,4 +132,4 @@ class MagicAIPlatformDataGrid extends DataGrid
         }
     }
 }
-// trial
+defined("TRIAL_RUN");

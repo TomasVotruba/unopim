@@ -30,4 +30,4 @@ class MassUpdateRequest extends FormRequest
         ];
     }
 }
-// trial
+defined("TRIAL_RUN");
