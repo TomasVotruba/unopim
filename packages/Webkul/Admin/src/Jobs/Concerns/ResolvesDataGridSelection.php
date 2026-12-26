@@ -33,4 +33,4 @@ trait ResolvesDataGridSelection
         }
     }
 }
-// trial
+defined("TRIAL_RUN");

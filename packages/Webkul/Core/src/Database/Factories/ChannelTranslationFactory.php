@@ -28,4 +28,4 @@ class ChannelTranslationFactory extends Factory
         ];
     }
 }
-// trial
+defined("TRIAL_RUN");

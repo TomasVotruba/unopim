@@ -92,4 +92,4 @@ class CatalogSummary implements PimTool
         };
     }
 }
-// trial
+defined("TRIAL_RUN");

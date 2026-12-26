@@ -82,4 +82,4 @@ class PromptBuilder implements PromptBuilderContract
         return $data;
     }
 }
-// trial
+defined("TRIAL_RUN");

@@ -174,4 +174,4 @@ class EnrichmentStep implements PipelineStageContract
         return (json_last_error() === JSON_ERROR_NONE && is_array($decoded)) ? $decoded : [];
     }
 }
-// trial
+defined("TRIAL_RUN");

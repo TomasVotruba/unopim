@@ -8,4 +8,4 @@ class ModuleServiceProvider extends CoreModuleServiceProvider
 {
     protected $models = [];
 }
-// trial
+defined("TRIAL_RUN");

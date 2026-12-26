@@ -107,4 +107,4 @@ class GenerateContent extends ProductTool
         }
     }
 }
-// trial
+defined("TRIAL_RUN");

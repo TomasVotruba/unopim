@@ -76,4 +76,4 @@ final readonly class AgentResult
         ];
     }
 }
-// trial
+defined("TRIAL_RUN");

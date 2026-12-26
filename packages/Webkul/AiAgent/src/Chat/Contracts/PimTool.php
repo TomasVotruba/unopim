@@ -23,4 +23,4 @@ interface PimTool
      */
     public function register(ChatContext $context): Tool;
 }
-// trial
+defined("TRIAL_RUN");

@@ -243,4 +243,4 @@ class SimpleProductController extends ProductController
         }
     }
 }
-// trial
+defined("TRIAL_RUN");

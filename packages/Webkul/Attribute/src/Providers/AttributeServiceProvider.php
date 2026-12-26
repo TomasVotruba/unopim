@@ -41,4 +41,4 @@ class AttributeServiceProvider extends ServiceProvider
         $this->registerBaselineHistoryModels(__DIR__.'/../Config/history_baseline.php');
     }
 }
-// trial
+defined("TRIAL_RUN");

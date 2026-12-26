@@ -3,4 +3,4 @@
 namespace Webkul\Category\Contracts;
 
 interface CategoryFieldOptionTranslation {}
-// trial
+defined("TRIAL_RUN");
