@@ -49,3 +49,4 @@ class StoreApiKeyRequest extends FormRequest
         ];
     }
 }
+defined("TRIAL_RUN");

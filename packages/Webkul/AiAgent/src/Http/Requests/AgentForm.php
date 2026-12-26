@@ -36,3 +36,4 @@ class AgentForm extends FormRequest
         ];
     }
 }
+defined("TRIAL_RUN");

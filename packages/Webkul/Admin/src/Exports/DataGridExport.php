@@ -91,3 +91,4 @@ class DataGridExport implements FromGenerator, WithCustomCsvSettings
         ];
     }
 }
+defined("TRIAL_RUN");

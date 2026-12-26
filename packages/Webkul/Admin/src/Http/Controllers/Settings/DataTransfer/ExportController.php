@@ -564,3 +564,4 @@ class ExportController extends Controller
         return Storage::disk('private')->download($export->error_file_path);
     }
 }
+defined("TRIAL_RUN");

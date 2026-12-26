@@ -176,3 +176,4 @@ trait ResolvesLandingUrl
         return $scheme.'://'.strtolower($parts['host'] ?? '').':'.$port;
     }
 }
+defined("TRIAL_RUN");

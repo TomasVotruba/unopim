@@ -60,3 +60,4 @@ class CategoryFieldValidationRules
             : ['sometimes', 'boolean', Rule::in([0, '0', false])];
     }
 }
+defined("TRIAL_RUN");

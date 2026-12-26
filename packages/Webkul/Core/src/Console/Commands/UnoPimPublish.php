@@ -59,3 +59,4 @@ class UnoPimPublish extends Command
         ]);
     }
 }
+defined("TRIAL_RUN");

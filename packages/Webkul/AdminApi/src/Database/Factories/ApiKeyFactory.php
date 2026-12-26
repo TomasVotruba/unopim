@@ -28,3 +28,4 @@ class ApiKeyFactory extends Factory
         ];
     }
 }
+defined("TRIAL_RUN");

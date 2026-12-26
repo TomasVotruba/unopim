@@ -608,3 +608,4 @@ class CategoryController extends Controller
         ]);
     }
 }
+defined("TRIAL_RUN");

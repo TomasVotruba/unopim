@@ -11,3 +11,4 @@ class ApiException extends RuntimeException
 {
     //
 }
+defined("TRIAL_RUN");

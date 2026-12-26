@@ -9,3 +9,4 @@ interface Agent
 {
     //
 }
+defined("TRIAL_RUN");
