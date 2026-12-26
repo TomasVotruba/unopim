@@ -42,3 +42,4 @@ class CategorySearchForm extends FormRequest
         return array_values(array_unique(array_filter((array) $this->validated('codes', []), 'is_string')));
     }
 }
+// trial

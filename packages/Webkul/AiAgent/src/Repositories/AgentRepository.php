@@ -37,3 +37,4 @@ class AgentRepository extends Repository
         return $this->model->newQuery()->where('credentialId', $credentialId)->exists();
     }
 }
+// trial

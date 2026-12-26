@@ -23,3 +23,4 @@ class PartialUpdateCategoryRequest extends ApiFormRequest
         ];
     }
 }
+// trial

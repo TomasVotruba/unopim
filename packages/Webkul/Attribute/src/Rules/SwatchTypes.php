@@ -18,3 +18,4 @@ class SwatchTypes implements ValidationRule
         }
     }
 }
+// trial
