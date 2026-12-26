@@ -56,3 +56,4 @@ class RoleForm extends FormRequest
         ];
     }
 }
+defined("TRIAL_RUN");

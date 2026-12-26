@@ -58,3 +58,4 @@ class AttributeGroup extends TranslatableModel implements AttributeGroupContract
         return AttributeGroupFactory::new();
     }
 }
+defined("TRIAL_RUN");

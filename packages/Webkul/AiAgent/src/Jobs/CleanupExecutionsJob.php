@@ -32,3 +32,4 @@ class CleanupExecutionsJob implements ShouldQueue
             ->delete();
     }
 }
+defined("TRIAL_RUN");

@@ -23,3 +23,4 @@ trait AuthorizesPromptResource
         };
     }
 }
+defined("TRIAL_RUN");

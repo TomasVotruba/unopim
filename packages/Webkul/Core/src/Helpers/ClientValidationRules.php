@@ -63,3 +63,4 @@ class ClientValidationRules
         );
     }
 }
+defined("TRIAL_RUN");

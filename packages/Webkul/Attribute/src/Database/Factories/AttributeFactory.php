@@ -127,3 +127,4 @@ class AttributeFactory extends Factory
         });
     }
 }
+defined("TRIAL_RUN");

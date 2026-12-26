@@ -15,3 +15,4 @@ class AssociationTypeMassUpdateRequest extends SelectableMassUpdateRequest
         ];
     }
 }
+defined("TRIAL_RUN");

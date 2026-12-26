@@ -306,3 +306,4 @@ class AdminApiServiceProvider extends ServiceProvider
         return $tree;
     }
 }
+defined("TRIAL_RUN");

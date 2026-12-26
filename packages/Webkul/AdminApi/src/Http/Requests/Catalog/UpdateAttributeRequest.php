@@ -27,3 +27,4 @@ class UpdateAttributeRequest extends ApiFormRequest
         return $rules;
     }
 }
+defined("TRIAL_RUN");

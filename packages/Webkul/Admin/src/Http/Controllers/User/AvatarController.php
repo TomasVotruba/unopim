@@ -57,3 +57,4 @@ class AvatarController extends Controller
         return $date ?: null;
     }
 }
+defined("TRIAL_RUN");

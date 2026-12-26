@@ -209,3 +209,4 @@ class VerifyAppUrlMatches
         ])->render();
     }
 }
+defined("TRIAL_RUN");

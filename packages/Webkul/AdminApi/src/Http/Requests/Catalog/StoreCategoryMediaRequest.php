@@ -19,3 +19,4 @@ class StoreCategoryMediaRequest extends CategoryMediaRequest
         ];
     }
 }
+defined("TRIAL_RUN");
